@@ -1,0 +1,12 @@
+[project]
+name = "alarm-clock"
+version = "0.1.0"
+description = "A Python CLI alarm clock"
+requires-python = ">=3.14"
+dependencies = [
+    "click>=8.4.1",
+    "schedule>=1.2.2",
+]
+
+[project.scripts]
+alarm = "alarm_clock.cli:main"
